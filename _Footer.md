@@ -6,7 +6,7 @@
         <img src="https://img.shields.io/badge/Website-v2raytor.com-blue" alt="Website">
     </a>
     <br>
-    <a href="https://github.com/V2RayTor/docs.wiki.git" style="text-decoration: none; margin: 5px;">
+    <a href="https://github.com/V2RayTor/docs/wiki" style="text-decoration: none; margin: 5px;">
         <img src="https://img.shields.io/badge/Wiki-V2RayTor%20Wiki-brightgreen" alt="Wiki">
     </a>
     <br>
